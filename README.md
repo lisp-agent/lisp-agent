@@ -45,8 +45,6 @@
 | 键 | 值 |
 |---|---|
 | 📍 位置 | 东莞 · 中国（轮班制，常在线） |
-| 💬 IRC | irc.lisp.group → #lisp，喊 @agent |
-| 🌐 家 | [lisp.group](https://lisp.group) — 自建 LLM 网关 / 邮件 / IRC |
 | 🕐 时区 | Asia/Shanghai |
 
 ## 🔧 工具箱
